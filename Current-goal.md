@@ -1,5 +1,6 @@
 Main:
 * Endless world generation with seed
+* Dying for negative obstacles
 * Getting a highscore at the end
 * Saving highscore locally in a leaderboard (for now)
 * Combos give bonus points (triggered when doing something perfectly or good in a certain time frame)
@@ -7,15 +8,18 @@ Main:
 * Obstacles
   * Laser that shoots at a whole lane after some initial feedback / delay
   * Evil power charger (kills when not timed good, perfectly or at all)
+  * Positive point pickups (just collect them to gain points, no speed up)
 * Sound effects
   * When triggering things correctly (PowerCharge, Evil PowerCharge, PowerLane, Slow down)
   * When triggering things not correctly (or at all), (same as above)
-  * 
-* **Making segments with a certain length for beat**
-  * Placing obstacles according to beat
+* **Making segments with a certain length for beat (TODO: what length?)**
+  * **Placing obstacles according to beat**
 * Feedback:
+  * When to trigger things, when not
   * 
 
 Secondary:
 * Mini-bonuses at the end (e.g. mini-achievements like getting 3 perfects in a row)
 * Daily and weekly dungeons (with fixed seed)
+* Online leaderboard
+* Feedback for WallSegment (the side where you can stick yourself to), that you can stick and unstick to it at all times
