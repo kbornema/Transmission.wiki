@@ -22,4 +22,4 @@ Secondary:
 * Mini-bonuses at the end (e.g. mini-achievements like getting 3 perfects in a row)
 * Daily and weekly dungeons (with fixed seed)
 * Online leaderboard
-* Feedback for WallSegment (the side where you can stick yourself to), that you can stick and unstick to it at all times
+* Feedback for WallSegment (the side where you can stick yourself to), that you can stick and unstick to it at all times (e.g. fill empty space with polygon that interpolates the colors)
