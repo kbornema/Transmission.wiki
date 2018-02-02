@@ -1,6 +1,7 @@
 Main:
 * Creating a main menu
 * Endless world generation with seed
+  * Making the world harder over time (by assigning difficulty to segments, new segments get harder)
 * Dying for negative obstacles (Evil PowerCharge, WallSegment (when too slow), Laser)
 * Getting a highscore at the end
 * Saving highscore locally in a leaderboard (for now)
