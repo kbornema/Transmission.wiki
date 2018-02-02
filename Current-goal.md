@@ -11,7 +11,7 @@ Main:
   * When triggering things correctly (PowerCharge, Evil PowerCharge, PowerLane, Slow down)
   * When triggering things not correctly (or at all), (same as above)
   * 
-* ** Making segments with a certain length for beat**
+* **Making segments with a certain length for beat**
   * Placing obstacles according to beat
 * Feedback:
   * 
