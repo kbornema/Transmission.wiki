@@ -1,5 +1,5 @@
 Kai:
 * TODO
 
-Matthies:
+Matthis:
 * TODO
