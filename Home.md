@@ -1,3 +1,3 @@
 Welcome to the Transmission wiki!
 
-TODO
+[Complete idea list](https://github.com/kbornema/Transmission/wiki/Complete-idea-list)
