@@ -27,6 +27,7 @@ Main:
   * When to trigger things, when not
   * Making obstacles more obvious / visible
   * Visualize obstacles (Evil power charge)
+  * Improve visibility of transitions (seem small because of motion blur)
 
 Secondary:
 * Tutorial level (hand placed, show each obstacle once)
